@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "871073020436",
+    "project_id": "campusolx-ed456",
+    "storage_bucket": "campusolx-ed456.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871073020436:android:160e43ddc8973351e84501",
+        "android_client_info": {
+          "package_name": "com.example.campusolx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "871073020436-6211s7a7pfn97tr45rqnhngd5o0gm6ph.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.campusolx",
+            "certificate_hash": "e1f25060ce7081b1a8fe320b0d99c65fc5af59cf"
+          }
+        },
+        {
+          "client_id": "871073020436-4hnju909jrdq1aigmpki1lhejfgm1l0i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2USRLbt78cnJKFWs0aiSd9Jj_br4cl9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "871073020436-4hnju909jrdq1aigmpki1lhejfgm1l0i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

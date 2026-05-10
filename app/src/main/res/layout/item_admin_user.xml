@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="8dp"
+    android:background="@color/surface">
+
+    <TextView android:id="@+id/tvName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="18sp" android:textColor="@color/text_primary"/>
+    <TextView android:id="@+id/tvEmail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_secondary"/>
+    <TextView android:id="@+id/tvNotesCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="@color/primary" android:layout_marginTop="4dp"/>
+    <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="italic" android:textColor="@color/primary" android:layout_marginTop="4dp"/>
+
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:scrollbars="none">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="end">
+            <Button android:id="@+id/btnVerify" android:layout_width="80dp" android:layout_height="36dp" android:textSize="11sp" android:text="Verify" android:backgroundTint="@color/primary" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btnSuspend" android:layout_width="90dp" android:layout_height="36dp" android:textSize="11sp" android:text="Suspend" android:backgroundTint="#FF9800" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btnBan" android:layout_width="80dp" android:layout_height="36dp" android:textSize="11sp" android:text="Ban" android:backgroundTint="#F44336" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btnDelete" android:layout_width="80dp" android:layout_height="36dp" android:textSize="11sp" android:text="Delete" android:backgroundTint="#F44336" android:layout_marginEnd="4dp"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>

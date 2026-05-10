@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Use MaterialComponents theme to support TextInputLayout and other modern UI components -->
+    <style name="Base.Theme.Campusolx" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/brand_white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/brand_yellow_dark</item>
+        <item name="colorOnSecondary">@color/brand_black</item>
+        <!-- Match status bar to app background (soft cream); dark status icons on light bar (API 23+). -->
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+
+        <!-- Shared component styling -->
+        <item name="materialButtonStyle">@style/Widget.Campusolx.Button</item>
+        <item name="buttonStyle">@style/Widget.Campusolx.Button.Compat</item>
+        <item name="textInputStyle">@style/Widget.Campusolx.TextInputLayout</item>
+        <item name="cardViewStyle">@style/Widget.Campusolx.Card</item>
+    </style>
+
+    <style name="Theme.Campusolx" parent="Base.Theme.Campusolx" />
+
+    <style name="Theme.Campusolx.Launch" parent="Theme.Campusolx">
+        <item name="android:windowBackground">@drawable/launch_screen</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDisablePreview">false</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

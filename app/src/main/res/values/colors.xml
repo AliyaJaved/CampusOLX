@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand palette inspired by logo -->
+    <color name="brand_cream">#F7E9C3</color>
+    <color name="brand_yellow">#E8C66A</color>
+    <color name="brand_yellow_dark">#D6B058</color>
+    <color name="brand_black">#1F1F1F</color>
+    <color name="brand_brown_red">#8C3D2F</color>
+    <color name="brand_white">#FFFFFFFF</color>
+    <color name="accent_red">#C33A2C</color>
+
+    <!-- Splash Screen Color -->
+    <color name="splash_bg">@color/brand_cream</color>
+    <color name="dark_red">@color/brand_brown_red</color>
+    
+    <!-- App Theme Colors -->
+    <color name="primary">@color/brand_brown_red</color>
+    <color name="primary_dark">#6F2F24</color>
+    <color name="accent">@color/brand_yellow</color>
+    <color name="background">@color/brand_cream</color>
+    <color name="surface">@color/brand_white</color>
+    <color name="surface_variant">#FFF9E9</color>
+    <color name="text_primary">@color/brand_brown_red</color>
+    <color name="text_secondary">#625E52</color>
+    <color name="divider">#E8D9AE</color>
+
+    <!-- Button state colors -->
+    <color name="button_primary">@color/brand_yellow</color>
+    <color name="button_primary_pressed">@color/brand_yellow_dark</color>
+    <color name="button_text">@color/brand_black</color>
+    <color name="button_stroke">#CFAF5B</color>
+    <color name="google_red">#DB4437</color>
+    <color name="google_blue">#4285F4</color>
+    <color name="google_green">#0F9D58</color>
+    <color name="google_yellow">#F4B400</color>
+</resources>

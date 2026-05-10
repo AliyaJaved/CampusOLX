@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Extend base theme so API 35+ keeps status bar / colors; only add the opt-out here. -->
+    <style name="Theme.Campusolx" parent="Base.Theme.Campusolx">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+
+    <style name="Theme.Campusolx.Launch" parent="Theme.Campusolx" />
+</resources>
